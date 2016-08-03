@@ -2,4 +2,4 @@ Estimation is guessing. Effort is relative. We're going to be guessing. That's O
 
 XS = 0-1 hour; S = 2-8 hours; M = 9-16 hours; etc
 
-![Table](https://www.evernote.com/shard/s202/sh/13b8d121-616f-4108-885d-a454450c9878/2cd1bbc1f96a44a2/res/cc00ad59-57fd-474d-8e2c-571f52092817/skitch.png?resizeSmall&width=832)
+![Table](https://www.evernote.com/shard/s202/sh/15f4a347-b250-4114-8c84-e59fd8d27465/05af189b590d521b/res/acc13c6a-42a2-4dc6-ae5e-d64b92270233/skitch.png?resizeSmall&width=832)
