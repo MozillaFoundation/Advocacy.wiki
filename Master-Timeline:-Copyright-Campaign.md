@@ -66,11 +66,13 @@ Integrate templates into Nationbuilder
 
 Localization functionality
 
-QA - September 13-15
+Quality Assurance (QA)
 
-Test site for functionality
+9/13 - Test site for functionality
 
-## Salesforce integration: August 15-September 15
+9/15 - all QA and testing complete
+
+## Salesforce integration: 
 
 9/15 - Salesforce integration completed
 
