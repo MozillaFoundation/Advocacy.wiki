@@ -1,4 +1,4 @@
-## Petition v1.0:
+## Petition & Public Education
 
 8/12 - Final designs from Mozilla team sent to Fission
 
@@ -20,6 +20,7 @@
 
 9/6 - Tier 2 localized petitions launch
 
+9/9 - V2 Website launched
 
 ## Data integration between NationBuilder > Salesforce + Exact Target
 
