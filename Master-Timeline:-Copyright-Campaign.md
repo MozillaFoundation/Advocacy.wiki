@@ -12,20 +12,20 @@
 
 8/24 - Test & adjust templates 
 
-8/24 - Petition v1.0 Launch
+**8/24 - Petition v1.0 Launch**
 
 8/24 - Content submitted for Tier 2 localization
 
 8/31 - Tier 2 localization complete
 
-9/6 - Tier 2 localized content LIVE
+9/6 - Tier 2 localized petitions launch
 
 
 ## Data integration between NationBuilder > Salesforce + Exact Target
 
 8/12 - Decision about using Basket vs. direct integration
 
-8/24 - Integration completed
+**8/24 - Integration completed**
 
 8/25 - Documentation completed
 
@@ -62,7 +62,7 @@
 ## Slicing/ Development: August 30 - September 12
 Slice templates
 
-Integrate templates into nationbuilder
+Integrate templates into Nationbuilder
 
 Localization functionality
 
@@ -76,6 +76,6 @@ Test site for functionality
 
 9/15 - QA complete
 
-9/15 - Launch
+**9/15 - Launch Maker Party events**
 
 9/16 - Final documentation
