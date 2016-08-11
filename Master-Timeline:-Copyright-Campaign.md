@@ -1,0 +1,75 @@
+## Petition v1.0:
+
+8/12 - Final designs from Mozilla team sent to Fission
+
+8/12 - Final Content due in EN (all text and form fields; etc)
+
+8/16 - Localization in Tier 1 locales due
+
+8/22 - Complete Slicing Development
+
+8/23 - QA of Petition
+
+8/24 - Test & adjust templates 
+
+8/24 - Petition v1.0 Launch
+
+
+## Data integration between NationBuilder > Salesforce + Exact Target
+
+8/12 - Decision about using Basket vs. direct integration
+
+8/24 - Integration completed
+
+8/25 - Documentation completed
+
+
+## Maker Party Events: 
+
+8/8 - Fission sent Discovery Survey
+
+8/11 - Mozilla completes Discovery Survey
+
+8/15 - Fission to send v1 wireframes  
+
+8/16 - Mozilla to review
+
+8/17 - Fission to send v2 
+
+8/18 - Mozilla to make final edits 
+
+8/22 - Fission to send v1 mock-ups
+
+8/24 - Mozilla to review mock-ups
+
+8/18 - Mozilla submits EN content for Tier 1 localization
+
+8/23 - Localization completed for Tier 1
+
+8/24 - Mozilla to send final content
+
+8/26 - Fission to send v2 mock-ups
+
+8/29 - Mozilla to send final feedback
+
+
+## Slicing/ Development: August 30 - September 12
+Slice templates
+
+Integrate templates into nationbuilder
+
+Localization functionality
+
+QA - September 13-15
+
+Test site for functionality
+
+## Salesforce integration: August 15-September 15
+
+9/15 - Salesforce integration completed
+
+9/15 - QA complete
+
+9/15 - Launch
+
+9/16 - Final documentation
