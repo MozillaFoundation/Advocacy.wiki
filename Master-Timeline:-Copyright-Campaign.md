@@ -2,7 +2,7 @@
 
 8/12 - Final designs from Mozilla team sent to Fission
 
-8/12 - Final Content due in EN (all text and form fields; etc)
+8/12 - Final Content due in EN to localizers (all text and form fields; etc)
 
 8/16 - Localization in Tier 1 locales due
 
@@ -13,6 +13,12 @@
 8/24 - Test & adjust templates 
 
 8/24 - Petition v1.0 Launch
+
+8/24 - Content submitted for Tier 2 localization
+
+8/31 - Tier 2 localization complete
+
+9/6 - Tier 2 localized content LIVE
 
 
 ## Data integration between NationBuilder > Salesforce + Exact Target
