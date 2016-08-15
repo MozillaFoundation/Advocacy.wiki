@@ -1,8 +1,8 @@
 ## Petition & Public Education
 
-8/12 - Final designs from Mozilla team sent to Fission
+8/12 - <del>Final designs from Mozilla team sent to Fission</del>
 
-8/12 - Final Content due in EN to localizers (all text and form fields; etc)
+8/12 - <del>Final Content due in EN to localizers (all text and form fields; etc)</del>
 
 8/16 - Localization in Tier 1 locales due
 
