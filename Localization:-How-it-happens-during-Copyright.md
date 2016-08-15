@@ -1,4 +1,5 @@
 **For copy that shows up on a Nationbuilder page:**
+
 1. Add strings to our Github repo: https://github.com/mozilla/advocacy.mozilla.org/edit/master/locales/en-US/copy-right.properties
 
 2. Those strings are automatically added to Pontoon. Mozilla L10N Localizers are watching Pontoon and will see it in their queue. 
