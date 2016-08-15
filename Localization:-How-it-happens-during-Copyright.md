@@ -14,6 +14,8 @@
 
 2. Those strings are automatically added to Pontoon. Mozilla L10N Localizers are watching Pontoon and will see it in their queue. 
 
+3. 
+
 
 **For copy that is intended for email, social (tweets or facebook updates):**
 
@@ -21,17 +23,13 @@
 
 2. Those strings are automatically added to Pontoon. Mozilla L10N Localizers are watching Pontoon and will see it in their queue. 
 
+3. Localized copy can be copied / pasted into ExactTarget, Twitter; etc. 
+
 
 
 **For copy that is intended for video subtitles:**
 
-1. Add strings to our Github repo: https://github.com/mozilla/advocacy.mozilla.org/edit/master/locales/en-US/copy-right.properties
-
-2. Those strings are automatically added to Pontoon. Localizers are watching Pontoon and will see it in their queue.
-
+TBD
 
 **For copy that is intended for video voice-over:**
-
-1. Add strings to our Github repo: https://github.com/mozilla/advocacy.mozilla.org/edit/master/locales/en-US/copy-right.properties
-
-2. Those strings are automatically added to Pontoon. Localizers are watching Pontoon and will see it in their queue.
+TBD
