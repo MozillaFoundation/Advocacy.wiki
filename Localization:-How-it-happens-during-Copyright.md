@@ -4,9 +4,11 @@
 
 2. Those strings are automatically added to Pontoon. Mozilla L10N Localizers are watching Pontoon and will see it in their queue. 
 
-3. Once strings are localized on Pontoon, Kontextor (localization firm contracted by Mozilla) will copy > paste the final, reviewed strings into Bablic.
+3. Once strings are localized on Pontoon, policy team may want a final review of the language to make sure the nuance and meaning is still intact. 
 
-4. Bablic is integrated with Nationbuilder. Localized pages will be rendered in Nationbuilder.
+4. Kontextor (localization firm contracted by Mozilla) will copy > paste the final, reviewed strings into Bablic.
+
+5. Bablic is integrated with Nationbuilder. Localized pages will be rendered in Nationbuilder.
 
 
 **For copy that shows up on a mozilla-owned domain, such as learning.mozilla.org page:**
