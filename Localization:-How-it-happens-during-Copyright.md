@@ -6,7 +6,7 @@
 
 3. Once strings are localized on Pontoon, policy team may want a final review of the language to make sure the nuance and meaning is still intact. (PLEASE CHECK WITH Raegan on whether this step is required for specific content.)
 
-4. Kontextor (localization firm contracted by Mozilla) will copy > paste the final, reviewed strings into Bablic.
+4. When the Pontoon strings are FINAL and approved, Zuzanna at Kontextor (localization firm contracted by Mozilla) will copy > paste the final, reviewed strings into Bablic.
 
 5. Bablic is integrated with Nationbuilder. Localized pages will be rendered in Nationbuilder.
 
