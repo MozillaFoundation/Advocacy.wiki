@@ -24,7 +24,7 @@
 
 ## Data integration between NationBuilder > Salesforce + Exact Target
 
-8/12 - Decision about using Basket vs. direct integration
+8/12 - <del>Decision about using Basket vs. direct integration
 
 **8/24 - Integration completed**
 
