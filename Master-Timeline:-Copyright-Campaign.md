@@ -33,17 +33,17 @@
 
 ## Maker Party Events: 
 
-8/8 - Fission sent Discovery Survey
+8/8 - <del>Fission sent Discovery Survey
 
-8/11 - Mozilla completes Discovery Survey
+8/11 - <del>Mozilla completes Discovery Survey (sent 8/17)
 
-8/15 - Fission to send v1 wireframes  
+8/15 - <del>Fission to send v1 wireframes  
 
-8/16 - Mozilla to review
+8/16 - <del>Mozilla to review
 
-8/17 - Fission to send v2 
+8/17 - <del>Fission to send v2 
 
-8/18 - Mozilla to make final edits 
+8/18 - <del>Mozilla to make final edits 
 
 8/22 - Fission to send v1 mock-ups
 
