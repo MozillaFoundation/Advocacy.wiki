@@ -35,4 +35,6 @@
 TBD
 
 **For copy that is intended for video voice-over:**
-TBD
+1. Create a copy of the (locked) script
+2. Create new columns for the languages that need to be translated
+3. Add the content to this spreadsheet and notify localizers https://docs.google.com/spreadsheets/d/1wQt_Em7DkEWprx-bFHqV8CpHJub3T5Gf9YCKqbMA1XE/edit#gid=1965825253
