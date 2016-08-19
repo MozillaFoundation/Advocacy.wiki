@@ -4,7 +4,7 @@
 
 8/12 - <del>Final Content due in EN to localizers (all text and form fields; etc)</del>
 
-8/16 - Localization in Tier 1 locales due
+8/16 - <del>Localization in Tier 1 locales due
 
 8/22 - Complete Slicing Development
 
