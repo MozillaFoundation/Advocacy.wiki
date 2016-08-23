@@ -21,6 +21,9 @@
 9/6 - Tier 2 localized petitions launch
 
 9/9 - V2 Website launched
+* explainer video
+* 2 microvideos
+* postcard generator app
 
 ## Data integration between NationBuilder > Salesforce + Exact Target
 
