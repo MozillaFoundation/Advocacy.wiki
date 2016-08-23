@@ -36,3 +36,7 @@ TBD
 
 **For copy that is intended for video voice-over:**
 Follow above instructions, making a new string for each shot of the script
+
+**Where to find Polish translations**
+
+Polish isn't done through Pontoon, it's done right in Github, so if you're looking for Polish translations, you can find those here: https://github.com/mozilla/advocacy.mozilla.org/tree/master/locales/pl
