@@ -4,7 +4,7 @@
 
 * Bulgarian (80%)
 
-* Czeck (80%)
+* Czech (80%)
 
 * Italian (0%)
 
@@ -14,7 +14,7 @@
 
 * Bulgarian (0%)
 
-* Czeck (0%)
+* Czech (0%)
 
 * Italian (0%)
 
@@ -24,6 +24,6 @@
 
 * Bulgarian (0%)
 
-* Czeck (0%)
+* Czech (0%)
 
 * Italian (0%)
