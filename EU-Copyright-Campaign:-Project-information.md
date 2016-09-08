@@ -25,7 +25,7 @@ https://docs.google.com/spreadsheets/d/1sHNiPi3Gzv3p55c_av9lW31Qp_r10TJmK9w8KXdP
 **Maker Party (events)**
 - [wireframes] (https://redpen.io/ara44235f28a055e41)
 - [desktop comps] (https://invis.io/G78C7AR2E)
-- [mobile] (https://invis.io/J98HLYNB6)
+- [mobile comps] (https://invis.io/J98HLYNB6)
 - [copy deck] (https://docs.google.com/document/d/16ObBANwvduy59NjYC3aOF9cIPsDG3RdGszmHwqXHPv4/edit)
 
 
