@@ -51,25 +51,25 @@ https://learning.mofostaging.net/en-US/events/resources
 https://learning.mofostaging.net/en-US/events/
 
 **Same pages on Pontoon**
-https://pontoon.mozilla.org/en-GB/mozilla-learning-network/Events/
-https://pontoon.mozilla.org/en-GB/mozilla-learning-network/Event%20Resources/
+- https://pontoon.mozilla.org/en-GB/mozilla-learning-network/Events/
+- https://pontoon.mozilla.org/en-GB/mozilla-learning-network/Event%20Resources/
 
 **Maker Party pages on Nationbuilder**
-Desktop: https://invis.io/G78C7AR2E
-Mobile: https://invis.io/J98HLYNB6
+- Desktop: https://invis.io/G78C7AR2E
+- Mobile: https://invis.io/J98HLYNB6
 
 **Maker Party activities**
 Original Github pages link:
-https://github.com/chadsansing/eu-maker-party-sample-activites
+- https://github.com/chadsansing/eu-maker-party-sample-activites
 
-**Thimble source lives here:**
-https://thimble.mozilla.org/en-US/user/scott/499655
+Thimble source lives here:
+- https://thimble.mozilla.org/en-US/user/scott/499655
 
-**Links to the actual projects are here:**
-https://thimbleprojects.org/scott/99495/activity01-meme-around.html
-https://thimbleprojects.org/scott/99495/activity02-contribute-to-the-commons.html
-https://thimbleprojects.org/scott/99495/activity03-startup-salon.html
-https://thimbleprojects.org/scott/99495/activity04-dont-break-the-internet.html
-https://thimbleprojects.org/scott/99495/activity05-copyright-forum.html
+Links to the actual projects are here:
+- https://thimbleprojects.org/scott/99495/activity01-meme-around.html
+- https://thimbleprojects.org/scott/99495/activity02-contribute-to-the-commons.html
+- https://thimbleprojects.org/scott/99495/activity03-startup-salon.html
+- https://thimbleprojects.org/scott/99495/activity04-dont-break-the-internet.html
+- https://thimbleprojects.org/scott/99495/activity05-copyright-forum.html
 
 
