@@ -10,7 +10,7 @@ Tier 2: Italian, Dutch, Czech, Bulgarian
 **Petition & Maker Party Full timeline:** 
 https://docs.google.com/spreadsheets/d/1sHNiPi3Gzv3p55c_av9lW31Qp_r10TJmK9w8KXdP2_g/edit#gid=0
 
-**Key Documents - EU Copyright Petition:**
+###Key Documents - EU Copyright Petition:
 * [EU Copyright Campaign Brief]( https://drive.google.com/open?id=1-zBIgYXIZN1dIH_b6ZCXBBpX6DIg9XcDmOju6zylDK0)
 * [EU Copyright Public Education Creative Brief](https://drive.google.com/open?id=1_Ie2v3bdrigwmpE_oSnRMKfb6oTW5ltLg6RNs7YlNfE)
 * [Master Email Production Calendar] (https://docs.google.com/spreadsheets/d/13qqXEY-6Spbol0ZaKs41saikYoNOPwFDlJRa5lvZGJA/edit#gid=4)
@@ -22,7 +22,7 @@ https://docs.google.com/spreadsheets/d/1sHNiPi3Gzv3p55c_av9lW31Qp_r10TJmK9w8KXdP
 - [comps] (https://redpen.io/p/jt5d4848f80e902f79)
 - [copy deck] (https://docs.google.com/document/d/1M0ptw1CWD2040IlxNRqZiA_fiVvv5MMjkfp96bI7Rg0/edit)
 
-**Key Documents - Maker Party:**
+###Key Documents - Maker Party:
 **Project overview:**
 The purpose of this project is to create an online community platform that allows for the easy creation of Maker Party events and provides access to additional event management functionality for trusted event leaders / coaches.
 
