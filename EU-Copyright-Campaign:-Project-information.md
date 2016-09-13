@@ -47,8 +47,8 @@ September 20, 2016
 
 ### Important Maker Party links
 **Maker Party pages on learning.moz**
-https://learning.mofostaging.net/en-US/events/resources
-https://learning.mofostaging.net/en-US/events/
+- https://learning.mofostaging.net/en-US/events/resources
+- https://learning.mofostaging.net/en-US/events/
 
 **Same pages on Pontoon**
 - https://pontoon.mozilla.org/en-GB/mozilla-learning-network/Events/
