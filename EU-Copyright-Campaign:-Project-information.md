@@ -3,7 +3,7 @@
 
 Many tasks related to setting up the platform will be shared between the Events Platform for Maker Party and the EU Copyright Petition website, also built with Nationbuilder.
 
-**Supported languages:
+**Supported languages:**
 - Tier 1: English, French, German, Spanish, Polish
 - Tier 2: Italian, Dutch, Czech, Bulgarian
 
