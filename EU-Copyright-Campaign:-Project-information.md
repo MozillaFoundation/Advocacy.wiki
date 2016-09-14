@@ -59,6 +59,7 @@ September 20, 2016
 - Mobile: https://invis.io/J98HLYNB6
 
 **Maker Party activities**
+
 Original Github pages link:
 - https://github.com/chadsansing/eu-maker-party-sample-activites
 
