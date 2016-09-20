@@ -63,14 +63,3 @@ September 20, 2016
 Original Github pages link:
 - https://github.com/chadsansing/eu-maker-party-sample-activites
 
-Thimble source lives here:
-- https://thimble.mozilla.org/en-US/user/scott/499655
-
-Links to the actual projects are here:
-- https://thimbleprojects.org/scott/99495/activity01-meme-around.html
-- https://thimbleprojects.org/scott/99495/activity02-contribute-to-the-commons.html
-- https://thimbleprojects.org/scott/99495/activity03-startup-salon.html
-- https://thimbleprojects.org/scott/99495/activity04-dont-break-the-internet.html
-- https://thimbleprojects.org/scott/99495/activity05-copyright-forum.html
-
-
