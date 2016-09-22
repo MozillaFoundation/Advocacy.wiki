@@ -8,10 +8,10 @@ Many tasks related to setting up the platform will be shared between the Events 
 - Tier 2: Italian, Dutch, Czech, Bulgarian
 
 **localization status**
-1. [Copyright campaign localization schedule] (https://docs.google.com/spreadsheets/d/1fRalhwh5QzkT5ombXGu1QRqp2Tw50EXZb5oqQ0c5Ah8/edit#gid=925390509)
-- See "Status by locale" tab
-- This document includes L10n community translations
-2. [Kontextor localizations](https://docs.google.com/spreadsheets/d/1dBARa2Pr9NB_Q5ZdPOV1Jx9NOLbATSPk3etSfCWHTkk/edit#gid=0)
+- [Copyright campaign localization schedule] (https://docs.google.com/spreadsheets/d/1fRalhwh5QzkT5ombXGu1QRqp2Tw50EXZb5oqQ0c5Ah8/edit#gid=925390509)
+-- See "Status by locale" tab
+-- This document includes L10n community translations
+- [Kontextor localizations](https://docs.google.com/spreadsheets/d/1dBARa2Pr9NB_Q5ZdPOV1Jx9NOLbATSPk3etSfCWHTkk/edit#gid=0)
 
 **Petition & Maker Party Full timeline:** 
 https://docs.google.com/spreadsheets/d/1sHNiPi3Gzv3p55c_av9lW31Qp_r10TJmK9w8KXdP2_g/edit#gid=0
