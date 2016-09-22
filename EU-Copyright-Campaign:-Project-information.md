@@ -65,9 +65,11 @@ September 20, 2016
 - Mobile: https://invis.io/J98HLYNB6
 
 **Maker Party activities**
+[Maker Party Activity 1 - ”Post Crimes"](https://docs.google.com/a/mozilla.com/document/d/1SYlvAUgnFXvcyyFiRxjkKv9w2d24FURbRM8oyQ03uhE/edit?usp=sharing)
+[Maker Party Activity 2 - "Meme Around"]	(https://docs.google.com/a/mozilla.com/document/d/19KryggXsgF93vvmCYkNoFe7-OA60zMIOtKe4H47C7f8/edit?usp=sharing)
+[Maker Party Activity 3 - ”Contributing to the Commons"](https://docs.google.com/a/mozilla.com/document/d/1nzndrPLLjSORnw1kVPyFE5n4geFFrtClwhoVl8y4uRU/edit?usp=sharing)
+Maker Party Activity 4 - ”Super Party" - link n/a
 
-Original Github pages link:
-- https://github.com/chadsansing/eu-maker-party-sample-activites
 
 
 
