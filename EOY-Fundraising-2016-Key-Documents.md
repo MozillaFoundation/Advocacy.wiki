@@ -9,3 +9,6 @@ https://docs.google.com/spreadsheets/d/1huVMZb2FlKgILOM3q9Ky1Spf4qLpzdqkWH3Ka3Wh
 
 Email Production Schedule: 
 https://docs.google.com/spreadsheets/d/1lCpUiBe5B19SASA53CRpkzTK7hrBnxRANTT0kkRZDGo/edit#gid=4
+
+Localization Plan:
+https://docs.google.com/spreadsheets/d/1TGJWL6OgPqeQj9otd1GKfd9DWBlZpXp2uUC-zYs6VAc/edit#gid=0
