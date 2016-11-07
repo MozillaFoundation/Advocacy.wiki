@@ -12,3 +12,6 @@ https://docs.google.com/spreadsheets/d/1lCpUiBe5B19SASA53CRpkzTK7hrBnxRANTT0kkRZ
 
 Localization Plan:
 https://docs.google.com/spreadsheets/d/1TGJWL6OgPqeQj9otd1GKfd9DWBlZpXp2uUC-zYs6VAc/edit#gid=0
+
+Testing Plan:
+https://docs.google.com/spreadsheets/d/1Ihcus3J_25xLzw-bQeEBXuIY5X2Q3FD1MG0T1eRaQx4/edit#gid=0
